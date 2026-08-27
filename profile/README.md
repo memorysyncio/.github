@@ -1,13 +1,8 @@
 <p align="center">
   <a href="https://memorysync.io">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://memorysync.io/memorysync-logo-white.png">
-      <img src="https://memorysync.io/memorysync-logo.png" alt="MemorySync" width="360">
-    </picture>
+    <img src="https://raw.githubusercontent.com/memorysyncio/.github/main/profile/banner.png" alt="MemorySync — The Memory Infrastructure Layer for Production AI" width="830">
   </a>
 </p>
-
-<h3 align="center">The Memory Infrastructure Layer for Production AI</h3>
 
 <p align="center">
   Store, recall, and govern context at scale — with low-latency retrieval,<br>
