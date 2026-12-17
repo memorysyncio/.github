@@ -1,16 +1,16 @@
 # Security Policy
 
-MemorySync is proprietary, closed-source software operated at
-[memorysync.io](https://memorysync.io). We take the security of our platform
-and our customers' data seriously.
+We take the security of MemorySync and our customers' data seriously. This
+policy covers the platform at [memorysync.io](https://memorysync.io), our
+published SDKs and packages, and every public repository in this organization.
 
 ## Reporting a vulnerability
 
 **Please do not open a public GitHub issue for security problems.**
 
-If you believe you have found a security vulnerability in MemorySync — the API
-(`api.memorysync.io`), the dashboard, the SDKs, our published packages, or
-anything in this organization's repositories — report it privately:
+If you find a vulnerability in the API (`api.memorysync.io`), the dashboard,
+the SDKs, our published packages or anything in these repositories, report it
+privately:
 
 - **Email:** security@memorysync.io
 - Include: a description of the issue, steps to reproduce, the affected
